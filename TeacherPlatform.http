@@ -1,0 +1,6 @@
+@TeacherPlatform_HostAddress = http://localhost:5027
+
+GET {{TeacherPlatform_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
